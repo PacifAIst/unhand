@@ -1,0 +1,43 @@
+name: Site
+
+# Builds the website on every change. It also publishes it to Cloudflare Pages, once
+# this repository has a CLOUDFLARE_ACCOUNT_ID variable and a CLOUDFLARE_API_TOKEN secret.
+on:
+  push:
+    branches: [main]
+    paths: [site/**, assets/**, crates/unhand-core/**, crates/unhand-demo/**, xtask/**, Cargo.lock, .github/workflows/site.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  RUSTUP_TOOLCHAIN: 1.97.0
+
+concurrency:
+  group: site
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: rustup toolchain install 1.97.0 --profile minimal --target wasm32-unknown-unknown
+      - name: Install Zola
+        run: |
+          curl --fail --silent --show-error --location --output zola.tar.gz \
+            https://github.com/getzola/zola/releases/download/v0.23.6/zola-v0.23.6-x86_64-unknown-linux-gnu.tar.gz
+          echo "8f5132b3522412d04e395e0b25f6d68613ad272a873e54a2b3ebf664873024a4  zola.tar.gz" | sha256sum --check
+          sudo tar --extract --file zola.tar.gz --directory /usr/local/bin zola
+      - run: cargo xtask site
+      - uses: actions/upload-artifact@v7
+        with:
+          name: unhand-site
+          path: site/public
+      - name: Publish to Cloudflare Pages
+        if: vars.CLOUDFLARE_ACCOUNT_ID != ''
+        uses: cloudflare/wrangler-action@v4
+        with:
+          accountId: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          command: pages deploy site/public --project-name=unhand --branch=main

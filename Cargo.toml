@@ -1,0 +1,41 @@
+[workspace]
+resolver = "3"
+members = ["crates/*", "xtask"]
+
+[workspace.package]
+version = "0.3.0"
+edition = "2024"
+rust-version = "1.97"
+license = "AGPL-3.0-only"
+repository = "https://github.com/PacifAIst/unhand"
+homepage = "https://unhand.pages.dev"
+
+[workspace.dependencies]
+unhand-core = { path = "crates/unhand-core" }
+unhand-eye = { path = "crates/unhand-eye" }
+unhand-gate = { path = "crates/unhand-gate" }
+unhand-look = { path = "crates/unhand-look" }
+
+[workspace.lints.rust]
+missing_docs = "warn"
+unsafe_op_in_unsafe_fn = "deny"
+
+[workspace.lints.clippy]
+pedantic = { level = "warn", priority = -1 }
+undocumented_unsafe_blocks = "deny"
+multiple_unsafe_ops_per_block = "deny"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+
+# Drawing has to feel instant. Everything else has to be small.
+[profile.release.package]
+ab_glyph = { opt-level = 3 }
+ab_glyph_rasterizer = { opt-level = 3 }
+tiny-skia = { opt-level = 3 }
+tiny-skia-path = { opt-level = 3 }
+unhand-look = { opt-level = 3 }

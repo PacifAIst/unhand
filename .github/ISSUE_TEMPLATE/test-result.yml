@@ -1,0 +1,36 @@
+name: Test result
+description: Resultado de una prueba / 测试结果
+title: "Test: "
+labels: ["test result"]
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: Which remote tool did you use, and which version?
+      description: ¿Qué programa remoto usaste y qué versión? / 你用了哪款远程工具，什么版本？
+      placeholder: AnyDesk 9.0
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: What happened when the remote hand moved the mouse?
+      description: ¿Qué pasó cuando la mano remota movió el ratón? / 远程的手移动鼠标时发生了什么？
+      options:
+        - The warning appeared and the internet was cut / Salió el aviso y se cortó internet / 出现警告，网络已切断
+        - The warning appeared, but the internet stayed on / Salió el aviso, pero internet siguió funcionando / 出现警告，但网络没有断开
+        - Nothing happened / No pasó nada / 什么都没发生
+        - It warned me about my own mouse or another program / Me avisó por mi propio ratón u otro programa / 它对我自己的鼠标或其他程序发出了警告
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Your version of Windows
+      description: Press Windows + R and type winver. / Pulsa Windows + R y escribe winver. / 按 Windows + R，输入 winver。
+      placeholder: Windows 11 25H2
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything unusual?
+      description: ¿Algo raro? / 有什么异常吗？

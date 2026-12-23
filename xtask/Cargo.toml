@@ -1,0 +1,16 @@
+[package]
+name = "xtask"
+description = "Checks Unhand, packs it and builds its website"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+object = { version = "0.38", default-features = false, features = ["read_core", "pe", "std"] }
+sha2 = "0.11"
+zip = { version = "9", default-features = false, features = ["deflate"] }
+
+[lints]
+workspace = true

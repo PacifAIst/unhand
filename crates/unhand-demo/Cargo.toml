@@ -1,0 +1,19 @@
+[package]
+name = "unhand-demo"
+description = "Unhand's decision code for the browser, behind the demo on the website"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+unhand-core.workspace = true
+
+[lints]
+workspace = true

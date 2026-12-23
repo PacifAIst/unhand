@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+PackageIdentifier: PacifAIst.Unhand
+PackageVersion: "{version}"
+PackageLocale: en-US
+Publisher: PacifAIst
+PublisherUrl: https://github.com/PacifAIst
+PublisherSupportUrl: https://github.com/PacifAIst/unhand/issues
+PackageName: Unhand
+PackageUrl: https://github.com/PacifAIst/unhand
+License: AGPL-3.0-only
+LicenseUrl: https://github.com/PacifAIst/unhand/blob/main/LICENSE
+ShortDescription: Takes a remote-access scammer's hand off the mouse and cuts the internet.
+Description: |-
+  Scammers phone older people and talk them into opening a remote-control app. Unhand sits by the clock and notices when the mouse is moved by a program instead of a hand. It stops that hand, cuts the PC's internet and shows one calm warning: hang up, and call someone you trust.
+  It never looks at the screen, listens to the keyboard or goes online.
+Moniker: unhand
+Tags:
+  - anti-scam
+  - elderly
+  - guard
+  - privacy
+  - remote-access
+  - remote-control
+  - remote-desktop
+  - scam-protection
+  - security
+  - tech-support-scam
+ReleaseNotesUrl: https://github.com/PacifAIst/unhand/releases/tag/v{version}
+InstallationNotes: Run "unhand" to start it. Windows asks for permission, because cutting the internet needs administrator rights. "Start with Windows" is in its settings.
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0

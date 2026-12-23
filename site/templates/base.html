@@ -1,0 +1,71 @@
+{%- set links = config.extra -%}
+{%- if page is defined -%}{%- set here = page -%}{%- else -%}{%- set here = section -%}{%- endif -%}
+{#- The way up to the first page, so that the site works at any address. -#}
+{%- set steps = current_path | split(pat="/") | length -%}
+{%- if steps == 4 -%}{%- set up = "../../" -%}{%- elif steps == 3 -%}{%- set up = "../" -%}{%- else -%}{%- set up = "./" -%}{%- endif -%}
+<!doctype html>
+<html lang="{% if lang == 'zh' %}zh-Hans{% else %}{{ lang }}{% endif %}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; form-action 'none'; base-uri 'none'">
+<title>{{ here.title }}</title>
+<meta name="description" content="{{ here.description }}">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="{{ here.permalink | safe }}">
+{%- for other in links.languages %}
+<link rel="alternate" hreflang="{{ other.tag }}" href="{{ config.base_url | safe }}/{% if page is defined %}{{ other.help | safe }}{% else %}{{ other.path | safe }}{% endif %}">
+{%- endfor %}
+<link rel="alternate" hreflang="x-default" href="{{ config.base_url | safe }}/{% if page is defined %}{{ links.languages[0].help | safe }}{% endif %}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Unhand">
+<meta property="og:title" content="{{ here.title }}">
+<meta property="og:description" content="{{ here.description }}">
+<meta property="og:url" content="{{ here.permalink | safe }}">
+<meta property="og:image" content="{{ config.base_url | safe }}/made/share.{{ lang }}.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ here.extra.picture }}">
+{%- for other in links.languages %}
+<meta property="og:locale{% if other.code != lang %}:alternate{% endif %}" content="{{ other.locale }}">
+{%- endfor %}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffc54a">
+{%- if links.google %}
+<meta name="google-site-verification" content="{{ links.google }}">
+{%- endif %}
+{%- if links.bing %}
+<meta name="msvalidate.01" content="{{ links.bing }}">
+{%- endif %}
+<link rel="icon" href="{{ up }}favicon.ico" sizes="48x48">
+<link rel="icon" href="{{ up }}made/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="{{ up }}made/icon-180.png">
+<link rel="preload" href="{{ up }}fonts/atkinson-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ up }}unhand.css">
+{%- block head %}{% endblock %}
+</head>
+<body>
+
+<header class="top">
+  <a class="name" href="{% if page is defined %}../{% else %}./{% endif %}"><img src="{{ up }}made/favicon.svg" alt="" width="34" height="34">Unhand</a>
+  <nav>
+    {%- for other in links.languages %}
+    <a href="{{ up }}{% if page is defined %}{{ other.help | safe }}{% else %}{{ other.path | safe }}{% endif %}" lang="{{ other.tag }}" hreflang="{{ other.tag }}"{% if other.code == lang %} aria-current="page"{% endif %}>{{ other.name }}</a>
+    {%- endfor %}
+  </nav>
+  <a class="give" href="{{ links.donate | safe }}">{{ here.extra.donate }}</a>
+</header>
+
+<main>
+{%- block main %}{% endblock %}
+</main>
+
+<footer>
+  <a href="{{ links.repo | safe }}">{{ here.extra.footer.source }}</a>
+  {%- for other in links.languages %}{% if other.code == lang %}
+  <a href="{{ up }}{% if page is defined %}{{ other.path | safe }}{% else %}{{ other.help | safe }}{% endif %}">{{ here.extra.footer.other }}</a>
+  {%- endif %}{% endfor %}
+  <span>{{ here.extra.footer.quiet }}</span>
+</footer>
+</body>
+</html>

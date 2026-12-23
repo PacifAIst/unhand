@@ -1,0 +1,30 @@
+# Where the site lives. Links, search engines and shared pictures all go by this
+# address, so change it here, and only here, once the site gets a domain of its own.
+base_url = "https://unhand.pages.dev"
+title = "Unhand"
+default_language = "en"
+compile_sass = false
+generate_sitemap = true
+generate_robots_txt = true
+
+[languages.es]
+title = "Unhand"
+
+[languages.zh]
+title = "Unhand 松手"
+
+[extra]
+repo = "https://github.com/PacifAIst/unhand"
+download = "https://github.com/PacifAIst/unhand/releases/latest/download/unhand.zip"
+donate = "https://whydonate.com/fundraising/support-100-free-open-source-github-repositories"
+
+# The codes that Google Search Console and Bing Webmaster Tools give you to prove
+# that the site is yours. Empty means that nothing is added.
+google = ""
+bing = ""
+
+languages = [
+    { code = "en", tag = "en", name = "English", locale = "en_GB", path = "", help = "scammer-in-my-computer/" },
+    { code = "es", tag = "es", name = "Español", locale = "es_ES", path = "es/", help = "es/estafador-en-mi-ordenador/" },
+    { code = "zh", tag = "zh-Hans", name = "中文", locale = "zh_CN", path = "zh/", help = "zh/scammer-in-my-computer/" },
+]

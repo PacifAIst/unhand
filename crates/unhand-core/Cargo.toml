@@ -1,0 +1,12 @@
+[package]
+name = "unhand-core"
+description = "Every decision Unhand makes, with no operating-system code"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+
+[lints]
+workspace = true

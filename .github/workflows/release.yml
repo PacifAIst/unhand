@@ -1,0 +1,53 @@
+name: Release
+
+# Push a tag such as v0.3.0 and GitHub builds the download from this source,
+# certifies that it did, and publishes it.
+#
+# If the repository has a secret called WINGET_TOKEN, it also offers the new version
+# to winget. The token is a classic one with the scope "public_repo", because
+# wingetcreate opens a pull request in microsoft/winget-pkgs with it.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+  id-token: write
+  attestations: write
+  artifact-metadata: write
+
+env:
+  RUSTUP_TOOLCHAIN: 1.97.0
+
+jobs:
+  release:
+    runs-on: windows-latest
+    env:
+      WINGET_CREATE_GITHUB_TOKEN: ${{ secrets.WINGET_TOKEN }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v7
+      - name: Make sure that the tag and Cargo.toml agree
+        run: test "$GITHUB_REF_NAME" = "v$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml)"
+      - run: rustup toolchain install 1.97.0 --profile minimal
+      - run: cargo test --workspace --locked
+      - run: cargo xtask package
+      - uses: actions/attest@v4
+        with:
+          subject-path: target/unhand.zip
+      - name: Publish the download
+        run: |
+          cp packaging/release-notes.md target
+          cd target
+          sha256sum unhand.zip > SHA256SUMS.txt
+          gh release create "$GITHUB_REF_NAME" unhand.zip SHA256SUMS.txt \
+            --title "Unhand ${GITHUB_REF_NAME#v}" --notes-file release-notes.md --generate-notes
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Offer it to winget
+        if: env.WINGET_CREATE_GITHUB_TOKEN != ''
+        run: |
+          curl --fail --silent --show-error --location --output wingetcreate.exe https://aka.ms/wingetcreate/latest
+          ./wingetcreate.exe submit --no-open --prtitle "PacifAIst.Unhand version ${GITHUB_REF_NAME#v}" target/winget

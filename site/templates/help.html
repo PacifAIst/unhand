@@ -1,0 +1,29 @@
+{%- extends "base.html" -%}
+
+{%- block main %}
+{%- set x = page.extra %}
+<section class="hero plain">
+  <div class="pitch">
+    <h1><span>{{ x.heading }}</span></h1>
+    <p>{{ x.lead }}</p>
+  </div>
+</section>
+
+<section class="now">
+  <ol>
+    {%- for step in x.steps %}
+    <li><h2>{{ step[0] }}</h2><p>{{ step[1] | safe }}</p></li>
+    {%- endfor %}
+  </ol>
+  <aside>
+    <h2>{{ x.report[0] }}</h2>
+    <p>{{ x.report[1] | safe }}</p>
+    <h2>{{ x.again[0] }}</h2>
+    <p>{{ x.again[1] | safe }}</p>
+  </aside>
+</section>
+
+<section class="sources">
+  <p>{{ x.sources | safe }}</p>
+</section>
+{%- endblock %}

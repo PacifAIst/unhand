@@ -1,0 +1,19 @@
+[package]
+name = "unhand-look"
+description = "Draws everything Unhand shows: the panel by the clock, the warning and the icons"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+
+[dependencies]
+ab_glyph = "0.2"
+tiny-skia = { version = "0.12", default-features = false, features = ["std", "simd"] }
+
+[dev-dependencies]
+tiny-skia = "0.12"
+
+[lints]
+workspace = true

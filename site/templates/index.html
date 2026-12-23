@@ -1,0 +1,176 @@
+{%- extends "base.html" -%}
+
+{%- block head %}
+<script type="module" src="{{ up }}unhand.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "{{ config.base_url | safe }}/#site",
+      "url": "{{ config.base_url | safe }}/",
+      "name": "Unhand",
+      "alternateName": "Unhand 松手",
+      "inLanguage": ["en", "es", "zh-Hans"],
+      "publisher": { "@id": "{{ config.base_url | safe }}/#maker" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "{{ config.base_url | safe }}/#maker",
+      "name": "PacifAIst",
+      "url": "https://github.com/PacifAIst",
+      "logo": "{{ config.base_url | safe }}/made/icon-512.png"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "{{ config.base_url | safe }}/#app",
+      "name": "Unhand",
+      "description": {{ section.description | json_encode() | safe }},
+      "url": {{ section.permalink | json_encode() | safe }},
+      "applicationCategory": "SecurityApplication",
+      "operatingSystem": "Windows 10, Windows 11",
+      "downloadUrl": {{ links.download | json_encode() | safe }},
+      "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": 0, "priceCurrency": "EUR" },
+      "screenshot": [
+        "{{ config.base_url | safe }}/made/warning.{{ lang }}.webp",
+        "{{ config.base_url | safe }}/made/panel.{{ lang }}.webp"
+      ],
+      "author": { "@id": "{{ config.base_url | safe }}/#maker" },
+      "sameAs": {{ links.repo | json_encode() | safe }}
+    }
+  ]
+}
+</script>
+{%- endblock %}
+
+{%- block main %}
+{%- set x = section.extra -%}
+{%- set d = x.demo %}
+<section class="hero">
+  <div class="pitch">
+    <h1>{% for line in x.slogan %}<span>{{ line }}</span> {% endfor %}<small>{{ x.what }}</small></h1>
+    <p>{{ x.lead }}</p>
+    <a class="button" href="{{ links.download | safe }}">{{ x.download }}</a>
+    <p class="popup"><strong>{{ x.popup[0] }}</strong> {{ x.popup[1] }}</p>
+    <p class="status">{{ x.status }}</p>
+  </div>
+
+  <div class="desk" id="demo" data-hand="stranger"
+       data-after-moves="{{ d.after_moves }}" data-after-click="{{ d.after_click }}"
+       data-after-reconnect="{{ d.after_reconnect }}" data-after-send="{{ d.after_send }}"
+       data-after-cancel="{{ d.after_cancel }}">
+    <div class="set">
+      <svg class="wire" viewBox="0 0 170 190" aria-hidden="true">
+        <rect x="88" y="14" width="78" height="78" rx="16" fill="#fff"/><rect x="109" y="37" width="36" height="32" rx="6" fill="#351226"/>
+        <g class="plug"><path d="M-170 -14C-90 66 -20 84 54 53" fill="none" stroke="#351226" stroke-width="8" stroke-linecap="round"/><rect x="52" y="43" width="18" height="20" rx="5" fill="#351226"/><rect x="68" y="35" width="54" height="36" rx="7" fill="#fff" stroke="#351226" stroke-width="4"/><rect x="91" y="45" width="22" height="16" rx="3" fill="#ffc54a"/></g>
+      </svg>
+      <div class="stand" aria-hidden="true"></div>
+      <div class="monitor">
+        <div class="screen">
+          <div class="bank">
+            <p class="bar">{{ d.bank }}</p>
+            <div class="form">
+              <p class="title">{{ d.heading }}</p>
+              <dl><dt>{{ d.to }}</dt><dd>{{ d.who }}</dd><dt>{{ d.amount }}</dt><dd class="sum">{{ d.sum }}</dd></dl>
+              <button type="button" data-press="send">{{ d.send }}</button>
+              <button type="button" class="plain" data-press="cancel">{{ d.cancel }}</button>
+            </div>
+          </div>
+          <div class="shade" hidden>
+            <div class="card">
+              <div></div>
+              <section>
+                <p class="first">{{ d.warning }}</p>
+                <p class="why">{{ d.why }}</p>
+                <ol><li>{{ d.hang_up }}</li><li>{{ d.call }}</li></ol>
+                <button type="button" data-press="reconnect">{{ d.reconnect }}</button>
+              </section>
+            </div>
+          </div>
+          <p class="net"><span class="on">{{ d.online }}</span><span class="off">{{ d.unplugged }}</span></p>
+          <div class="hand" aria-hidden="true"><i></i><b class="him">{{ d.not_here }}</b><b class="she">{{ d.her }}</b></div>
+        </div>
+      </div>
+      <img class="note" src="{{ up }}made/note.{{ lang }}.svg" alt="" width="142" height="126">
+    </div>
+    <div class="play">
+      <fieldset>
+        <legend>{{ d.whose }}</legend>
+        <label><input type="radio" name="hand" value="stranger" checked><span>{{ d.stranger }}</span></label>
+        <label><input type="radio" name="hand" value="mum"><span>{{ d.mum }}</span></label>
+      </fieldset>
+      <p class="say" role="status"><span class="as-stranger">{{ d.play_stranger }}</span><span class="as-mum">{{ d.play_mum }}</span><span class="result"></span></p>
+      <button type="button" class="again" hidden>{{ d.again }}</button>
+    </div>
+    <noscript><img src="{{ up }}made/hero.{{ lang }}.svg" alt="{{ section.description }}"></noscript>
+  </div>
+</section>
+
+<section class="steps">
+  <h2>{{ x.steps.heading }}</h2>
+  <ol>
+    <li><img src="{{ up }}made/step-hand.svg" alt="" height="120" loading="lazy"><h3>{{ x.steps.hand[0] }}</h3><p>{{ x.steps.hand[1] }}</p></li>
+    <li><img src="{{ up }}made/step-plug.svg" alt="" height="120" loading="lazy"><h3>{{ x.steps.plug[0] }}</h3><p>{{ x.steps.plug[1] }}</p></li>
+    <li><img src="{{ up }}made/step-call.{{ lang }}.svg" alt="" height="120" loading="lazy"><h3>{{ x.steps.call[0] }}</h3><p>{{ x.steps.call[1] }}</p></li>
+  </ol>
+</section>
+
+<section class="clock">
+  <div class="corner">
+    <img src="{{ up }}made/panel.{{ lang }}.webp" alt="{{ x.clock.alt }}" width="832" height="1068" loading="lazy">
+    <p aria-hidden="true"><img src="{{ up }}made/favicon.svg" alt="" width="20" height="20"><span>17:55</span></p>
+  </div>
+  <div>
+    <h2>{{ x.clock.heading }}</h2>
+    <ul>
+      <li><div><img src="{{ up }}made/icon-call.svg" alt="" width="34" height="34"></div><h3>{{ x.clock.friend[0] }}</h3><p>{{ x.clock.friend[1] }}</p></li>
+      <li><div><img src="{{ up }}made/icon-sun.svg" alt="" width="34" height="34"><img src="{{ up }}made/icon-moon.svg" alt="" width="34" height="34"></div><h3>{{ x.clock.weather[0] }}</h3><p>{{ x.clock.weather[1] }}</p></li>
+      <li><div><img src="{{ up }}made/icon-rest.svg" alt="" width="34" height="34"></div><h3>{{ x.clock.rest[0] }}</h3><p>{{ x.clock.rest[1] }}</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="bit">
+  <div>
+    <h2>{{ x.bit.heading }}</h2>
+    <p>{{ x.bit.text }}</p>
+    <p>{{ x.bit.proof }} <a href="{{ links.repo | safe }}/blob/main/xtask/src/zero_data.rs">{{ x.bit.proof_link }}</a></p>
+  </div>
+  <div class="never">
+    <h3>{{ x.bit.never }}</h3>
+    <ul>{% for item in x.bit.list %}<li>{{ item }}</li>{% endfor %}</ul>
+  </div>
+</section>
+
+<section class="limits">
+  <h2>{{ x.limits.heading }}</h2>
+  <div>
+    <ul>{% for item in x.limits.list %}<li>{{ item }}</li>{% endfor %}</ul>
+    <p>{{ x.limits.note }}</p>
+  </div>
+</section>
+
+<section class="ask">
+  <h2>{{ x.ask.heading }}</h2>
+  <div>
+    {%- for item in x.ask.list %}
+    <details>
+      <summary><h3>{{ item.q }}</h3></summary>
+      {%- for part in item.a %}
+      <p>{{ part | safe }}</p>
+      {%- endfor %}
+    </details>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="give-big">
+  <h2>{{ x.give.heading }}</h2>
+  <p>{{ x.give.text }}</p>
+  <a class="button" href="{{ links.donate | safe }}">{{ x.donate }}</a>
+  <p class="promise">{{ x.give.promise }}</p>
+</section>
+{%- endblock %}

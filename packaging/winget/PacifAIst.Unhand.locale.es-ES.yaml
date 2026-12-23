@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.28.0.schema.json
+PackageIdentifier: PacifAIst.Unhand
+PackageVersion: "{version}"
+PackageLocale: es-ES
+ShortDescription: Aparta del ratón la mano de un estafador remoto y corta internet.
+Description: |-
+  Hay estafadores que llaman a personas mayores y las convencen para abrir un programa de control remoto. Unhand se queda junto al reloj y nota cuándo mueve el ratón un programa en vez de una mano. Para esa mano, corta internet en el PC y muestra un solo aviso tranquilo: cuelga y llama a alguien de confianza.
+  Nunca mira la pantalla, ni escucha el teclado, ni se conecta a internet.
+InstallationNotes: Escribe "unhand" para abrirlo. Windows pide permiso, porque para cortar internet hacen falta derechos de administrador. En sus ajustes está "Iniciar con Windows".
+ManifestType: locale
+ManifestVersion: 1.28.0
