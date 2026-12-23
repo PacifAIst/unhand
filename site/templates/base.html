@@ -66,6 +66,7 @@
   <a href="{{ up }}{% if page is defined %}{{ other.path | safe }}{% else %}{{ other.help | safe }}{% endif %}">{{ here.extra.footer.other }}</a>
   {%- endif %}{% endfor %}
   <span>{{ here.extra.footer.quiet }}</span>
+  <a href="{{ links.maker | safe }}">{{ here.extra.footer.made }}</a>
 </footer>
 </body>
 </html>

@@ -7,6 +7,7 @@ slogan = ["Tu espacio,", "solo en tus manos."]
 what = "Unhand frena las estafas de acceso remoto en Windows."
 lead = "Un estafador convence a tu madre para que abra un programa de control remoto. Unhand aparta esa mano de su ratón, corta internet y le pide que te llame."
 download = "Descargar para Windows"
+soon = ["Ver en GitHub", "La descarga aún no ha salido.", "La primera versión está pasando las últimas pruebas."]
 popup = ["Windows mostrará un aviso azul.", "Unhand aún no está firmado. Pulsa «Más información» y luego «Ejecutar de todas formas»."]
 status = "Gratis, para Windows 10 y 11. Es una versión temprana: pruébala antes de confiar en ella."
 picture = "Una mano punteada con la etiqueta «no está en casa» pulsa Enviar en la página de un banco. Tu espacio, solo en tus manos."
@@ -97,6 +98,7 @@ text = "Sin versión de pago, sin cuentas y sin anuncios. Si Unhand te importa, 
 promise = "Unhand nunca pedirá dinero en un aviso. Eso es lo que hacen los estafadores."
 
 [extra.footer]
+made = "Hecho con ❤️ por PacifAIst"
 source = "Código fuente con licencia AGPL-3.0"
 quiet = "Sin cookies ni rastreo"
 other = "¿Hay alguien en tu ordenador ahora mismo?"

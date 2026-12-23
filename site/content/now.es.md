@@ -21,6 +21,7 @@ again = ["Que no vuelva a entrar", "<a href=\"../\">Unhand</a> es un guardián g
 sources = "Estos pasos siguen los consejos de <a href=\"https://www.incibe.es/ciudadania/blog/microsoft-te-ha-llamado-sin-haberlo-solicitado\">INCIBE</a>, de la <a href=\"https://www.oag.ca.gov/consumers/general/tech-support-scams\">Fiscalía General de California</a> y de la <a href=\"https://www.ftc.gov/techsupportscams\">Comisión Federal de Comercio</a> de Estados Unidos."
 
 [extra.footer]
+made = "Hecho con ❤️ por PacifAIst"
 source = "Código fuente con licencia AGPL-3.0"
 quiet = "Sin cookies ni rastreo"
 other = "Unhand, el guardián"

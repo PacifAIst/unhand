@@ -21,6 +21,7 @@ again = ["别让他再进来", "<a href=\"../\">Unhand</a> 是一款免费的 Wi
 sources = "这些步骤参考了<a href=\"https://m.gmw.cn/2026-08/08/content_1304545167.htm\">公安部新闻传媒</a>、<a href=\"https://www.ftc.gov/techsupportscams\">美国联邦贸易委员会</a>和<a href=\"https://www.oag.ca.gov/consumers/general/tech-support-scams\">加州总检察长办公室</a>的建议。"
 
 [extra.footer]
+made = "由 PacifAIst 用 ❤️ 制作"
 source = "源代码采用 AGPL-3.0 许可"
 quiet = "没有 Cookie，没有跟踪"
 other = "守护程序 Unhand"

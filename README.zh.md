@@ -29,6 +29,9 @@ Unhand 会把那只手拿开。远程的手一动鼠标，它就拦住光标，�
 
 ## 安装
 
+> [!NOTE]
+> **首个版本还没有发布。** 它正在做最后的测试，所以下面的下载暂时不能用。
+
 **下载 [unhand.zip](https://github.com/PacifAIst/unhand/releases/latest/download/unhand.zip)**，解压后打开 `unhand.exe`。适用于 Windows 10 和 11。
 
 > [!WARNING]
@@ -155,3 +158,10 @@ cargo run --package unhand-look --example gallery
 ## 许可证
 
 [AGPL-3.0](LICENSE)。守护父母电脑的程序，应该对每一个想检查它的人开放，每一份修改过的副本也一样。[字体](crates/unhand-look/fonts)采用 SIL Open Font License。
+
+---
+
+<p align="center">
+  由 PacifAIst 用 ❤️ 制作<br><br>
+  <a href="https://whydonate.com/fundraising/support-100-free-open-source-github-repositories"><img src="assets/button.png" alt="捐赠" height="84"></a>
+</p>

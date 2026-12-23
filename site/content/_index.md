@@ -7,6 +7,7 @@ slogan = ["Your space.", "Only your hands."]
 what = "Unhand stops remote-access scams on Windows PCs."
 lead = "A scammer talks your mum into opening a remote-control app. Unhand takes his hand off her mouse, cuts the internet and asks her to call you."
 download = "Download for Windows"
+soon = ["See it on GitHub", "The download isn't out yet.", "The first version is going through its last tests."]
 popup = ["Windows will show a blue warning.", "Unhand isn't signed yet. Press \"More info\", then \"Run anyway\"."]
 status = "Free, for Windows 10 and 11. This is an early version, so try it before you rely on it."
 picture = "A dashed hand labelled 'not in the room' presses Send on a bank page. Your space. Only your hands."
@@ -97,6 +98,7 @@ text = "No paid version, no account, no ads. If Unhand matters to you, help pay 
 promise = "Unhand will never ask for money in a warning. That's what scammers do."
 
 [extra.footer]
+made = "Made with ❤️ by PacifAIst"
 source = "Source code under AGPL-3.0"
 quiet = "No cookies, no tracking"
 other = "Someone is in your computer right now?"

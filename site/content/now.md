@@ -21,6 +21,7 @@ again = ["Keep him out next time", "<a href=\"../\">Unhand</a> is a free guard f
 sources = "These steps follow the advice of the <a href=\"https://www.oag.ca.gov/consumers/general/tech-support-scams\">California Attorney General</a>, the <a href=\"https://www.ftc.gov/techsupportscams\">US Federal Trade Commission</a> and <a href=\"https://www.incibe.es/ciudadania/blog/microsoft-te-ha-llamado-sin-haberlo-solicitado\">INCIBE</a>, Spain's cybersecurity institute."
 
 [extra.footer]
+made = "Made with ❤️ by PacifAIst"
 source = "Source code under AGPL-3.0"
 quiet = "No cookies, no tracking"
 other = "Unhand, the guard"

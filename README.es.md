@@ -29,6 +29,9 @@ Unhand aparta esa mano. En cuanto una mano remota mueve el ratón, detiene el pu
 
 ## Instalar
 
+> [!NOTE]
+> **La primera descarga aún no ha salido.** Está pasando las últimas pruebas, así que los enlaces de abajo todavía no funcionan.
+
 **Descarga [unhand.zip](https://github.com/PacifAIst/unhand/releases/latest/download/unhand.zip)**, extráelo y abre `unhand.exe`. Funciona en Windows 10 y 11.
 
 > [!WARNING]
@@ -155,3 +158,10 @@ Sin versión de pago, sin cuentas y sin anuncios. Si te importa, [ayuda a pagar 
 ## Licencia
 
 [AGPL-3.0](LICENSE). Un programa que protege el ordenador de tus padres debe estar abierto a quien quiera revisarlo, y también cada copia modificada. Las [fuentes](crates/unhand-look/fonts) tienen la licencia SIL Open Font License.
+
+---
+
+<p align="center">
+  Hecho con ❤️ por PacifAIst<br><br>
+  <a href="https://whydonate.com/fundraising/support-100-free-open-source-github-repositories"><img src="assets/button.png" alt="Donar" height="84"></a>
+</p>

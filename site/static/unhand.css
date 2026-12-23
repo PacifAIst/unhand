@@ -201,6 +201,7 @@ footer { display: flex; flex-wrap: wrap; gap: .5rem 2.5rem; padding: 2rem var(--
 .lost p + p { margin-top: .6rem; }
 
 :lang(zh) h1 { letter-spacing: 0; line-height: 1.18; }
+:lang(zh) h1 small { word-break: keep-all; }
 :lang(zh) h2, :lang(zh) h3, :lang(zh) .card .first { line-height: 1.35; }
 
 @media (max-width: 72rem) {

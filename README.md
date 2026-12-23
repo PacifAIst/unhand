@@ -29,6 +29,9 @@ Unhand takes that hand off. The moment a remote hand moves the mouse, it stops t
 
 ## Install
 
+> [!NOTE]
+> **The first download isn't out yet.** It's going through its last tests, so the links below don't work for now.
+
 **Download [unhand.zip](https://github.com/PacifAIst/unhand/releases/latest/download/unhand.zip)**, extract it and open `unhand.exe`. It runs on Windows 10 and 11.
 
 > [!WARNING]
@@ -155,3 +158,10 @@ No paid version, no account, no ads. If it matters to you, [help pay for the wor
 ## License
 
 [AGPL-3.0](LICENSE). A program that guards your parents' computer should be open to anyone who wants to check it, and so should every modified copy. The [fonts](crates/unhand-look/fonts) come under the SIL Open Font License.
+
+---
+
+<p align="center">
+  Made with ❤️ by PacifAIst<br><br>
+  <a href="https://whydonate.com/fundraising/support-100-free-open-source-github-repositories"><img src="assets/button.png" alt="Donate" height="84"></a>
+</p>

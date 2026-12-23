@@ -31,6 +31,10 @@ jobs:
       - uses: actions/checkout@v7
       - name: Make sure that the tag and Cargo.toml agree
         run: test "$GITHUB_REF_NAME" = "v$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml)"
+      - name: Make sure that no page still says "not out yet"
+        run: |
+          grep --quiet '^released = true' site/zola.toml
+          ! grep --quiet '^> \[!NOTE\]' README.md README.es.md README.zh.md
       - run: rustup toolchain install 1.97.0 --profile minimal
       - run: cargo test --workspace --locked
       - run: cargo xtask package

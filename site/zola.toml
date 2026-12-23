@@ -14,7 +14,11 @@ title = "Unhand"
 title = "Unhand 松手"
 
 [extra]
+maker = "https://github.com/PacifAIst"
 repo = "https://github.com/PacifAIst/unhand"
+
+# Whether there is a release to download. Until then, the big button leads to GitHub.
+released = false
 download = "https://github.com/PacifAIst/unhand/releases/latest/download/unhand.zip"
 donate = "https://whydonate.com/fundraising/support-100-free-open-source-github-repositories"
 

@@ -4,9 +4,10 @@ description = "免费开源的 Windows 10 和 11 守护程序。骗子一动妈�
 
 [extra]
 slogan = ["你的空间，", "只由你掌控。"]
-what = "Unhand 在 Windows 电脑上阻止远程控制诈骗。"
+what = "Unhand 在 Windows 电脑上<wbr>阻止远程控制诈骗。"
 lead = "骗子哄妈妈打开远程控制软件。Unhand 会把那只手从她的鼠标上拿开，切断网络，并提醒她给你打电话。"
 download = "下载 Windows 版"
+soon = ["在 GitHub 上查看", "下载还没有发布。", "第一个版本正在做最后的测试。"]
 popup = ["Windows 会弹出蓝色警告。", "Unhand 还没有签名。请点“更多信息”，再点“仍要运行”。"]
 status = "免费，适用于 Windows 10 和 11。这是早期版本，请先试用，再依靠它。"
 picture = "一只标着“不在这里”的虚线手正在银行页面上点击转账。你的空间，只由你掌控。"
@@ -97,6 +98,7 @@ text = "没有付费版，没有账号，没有广告。如果 Unhand 对你有�
 promise = "Unhand 绝不会在提示里要钱。只有骗子才那样做。"
 
 [extra.footer]
+made = "由 PacifAIst 用 ❤️ 制作"
 source = "源代码采用 AGPL-3.0 许可"
 quiet = "没有 Cookie，没有跟踪"
 other = "现在就有人在控制你的电脑？"
