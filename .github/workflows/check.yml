@@ -2,7 +2,7 @@ name: Check
 
 on:
   push:
-    branches: [main]
+    branches: [main, rehearsal]
   pull_request:
 
 permissions:
@@ -22,6 +22,8 @@ jobs:
       - run: cargo test --workspace --locked
       - name: Make the download, unless it could go online, listen to the keyboard or look at the screen
         run: cargo xtask package
+      - name: Play the scam against it
+        run: cargo xtask rehearse
       - uses: actions/upload-artifact@v7
         with:
           path: target/unhand.zip

@@ -1,14 +1,15 @@
-//! Moves the mouse the way a remote tool does, to try the test without a second computer.
+//! Uses the mouse without a hand, to try Unhand without a second computer.
 //!
 //! ```text
-//! cargo run -p unhand-eye --example stranger
+//! cargo run -p unhand-eye --example stranger          moves it, as a remote tool does
+//! cargo run -p unhand-eye --example stranger scrolls  as the software of a mouse does
 //! ```
 
 #[cfg(windows)]
 fn main() {
     use std::{thread::sleep, time::Duration};
     use windows::Win32::UI::Input::KeyboardAndMouse::{
-        INPUT, INPUT_0, INPUT_MOUSE, MOUSEEVENTF_MOVE, MOUSEINPUT, SendInput,
+        INPUT, INPUT_0, INPUT_MOUSE, MOUSEEVENTF_MOVE, MOUSEEVENTF_WHEEL, MOUSEINPUT, SendInput,
     };
 
     #[expect(
@@ -18,12 +19,20 @@ fn main() {
     )]
     const SIZE: i32 = size_of::<INPUT>() as i32;
 
+    let scrolls = std::env::args().any(|word| word == "scrolls");
     for step in 0..40 {
-        let sideways = if step < 20 { 6 } else { -6 };
-        let mi = MOUSEINPUT {
-            dx: sideways,
-            dwFlags: MOUSEEVENTF_MOVE,
-            ..Default::default()
+        let mi = if scrolls {
+            MOUSEINPUT {
+                mouseData: 120,
+                dwFlags: MOUSEEVENTF_WHEEL,
+                ..Default::default()
+            }
+        } else {
+            MOUSEINPUT {
+                dx: if step < 20 { 6 } else { -6 },
+                dwFlags: MOUSEEVENTF_MOVE,
+                ..Default::default()
+            }
         };
         let nudge = INPUT {
             r#type: INPUT_MOUSE,

@@ -3,13 +3,15 @@
 //! ```text
 //! cargo xtask zero-data target/release/unhand.exe
 //! cargo xtask package
+//! cargo xtask rehearse
 //! cargo xtask site
 //! ```
 //!
-//! See [`zero_data`], [`package`] and [`site`].
+//! See [`zero_data`], [`package`], [`rehearse`] and [`site`].
 
 mod licences;
 mod package;
+mod rehearse;
 mod site;
 mod winget;
 mod zero_data;
@@ -26,8 +28,9 @@ fn main() -> ExitCode {
         ["zero-data", program] => zero_data::check(program),
         ["package"] => package::build(None),
         ["package", system] => package::build(Some(system)),
+        ["rehearse"] => rehearse::play(),
         ["site"] => site::build(),
-        _ => Err("usage: cargo xtask zero-data <program.exe> | package | site".into()),
+        _ => Err("usage: cargo xtask zero-data <program.exe> | package | rehearse | site".into()),
     };
     match done {
         Ok(()) => ExitCode::SUCCESS,
