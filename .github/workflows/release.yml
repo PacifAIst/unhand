@@ -1,7 +1,8 @@
 name: Release
 
 # Publish a release on GitHub, with a tag such as v0.3.0. GitHub then builds the
-# download from this source, certifies that it did, and adds it to the release.
+# download from this source, certifies that it did, and adds it to the release. If
+# the release has no text of its own, it gets the one in packaging/release-notes.md.
 #
 # If the repository has a secret called WINGET_TOKEN, it also offers the new version
 # to winget. The token is a classic one with the scope "public_repo", because
@@ -44,8 +45,10 @@ jobs:
           cd target
           sha256sum unhand.zip > SHA256SUMS.txt
           gh release upload "$GITHUB_REF_NAME" unhand.zip SHA256SUMS.txt
+          test -n "$TEXT" || gh release edit "$GITHUB_REF_NAME" --notes-file ../packaging/release-notes.md
         env:
           GH_TOKEN: ${{ github.token }}
+          TEXT: ${{ github.event.release.body }}
       - name: Offer it to winget
         if: env.WINGET_CREATE_GITHUB_TOKEN != ''
         run: |

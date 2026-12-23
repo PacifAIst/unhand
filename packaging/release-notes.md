@@ -1,3 +1,9 @@
+Unhand is a free guard for Windows that stops remote-access scams. When a program moves the mouse instead of a hand, it stops the pointer, cuts that PC's internet and shows who to call.
+
+Unhand es un guardián gratuito para Windows que frena las estafas de acceso remoto. Cuando el ratón lo mueve un programa y no una mano, para el puntero, corta internet en ese PC y muestra a quién llamar.
+
+Unhand 是一款免费的 Windows 守护程序，用来阻止远程控制诈骗。当移动鼠标的是程序而不是手时，它会拦住指针、切断这台电脑的网络，并显示该打给谁。
+
 Download **unhand.zip**, extract it and open `unhand.exe`. It runs on Windows 10 and 11.
 
 > [!WARNING]
