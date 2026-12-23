@@ -38,6 +38,14 @@ jobs:
       - run: rustup toolchain install 1.97.0 --profile minimal
       - run: cargo test --workspace --locked
       - run: cargo xtask package
+      - name: Open the download, the way a visitor would
+        shell: pwsh
+        run: |
+          Expand-Archive target/unhand.zip target/opened
+          $unhand = Start-Process target/opened/Unhand/unhand.exe -PassThru
+          Start-Sleep -Seconds 8
+          if ($unhand.HasExited) { throw "It closed by itself, with code $($unhand.ExitCode)" }
+          Stop-Process -Id $unhand.Id
       - uses: actions/attest@v4
         with:
           subject-path: target/unhand.zip

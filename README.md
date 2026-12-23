@@ -29,9 +29,6 @@ Unhand takes that hand off. The moment a remote hand moves the mouse, it stops t
 
 ## Install
 
-> [!NOTE]
-> **The first download isn't out yet.** It's going through its last tests, so the links below don't work for now.
-
 **Download [unhand.zip](https://github.com/PacifAIst/unhand/releases/latest/download/unhand.zip)**, extract it and open `unhand.exe`. It runs on Windows 10 and 11.
 
 > [!WARNING]
