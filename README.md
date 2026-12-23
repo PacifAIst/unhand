@@ -29,9 +29,6 @@ Unhand takes that hand off. The moment a remote hand moves the mouse, it stops t
 
 ## Install
 
-> [!NOTE]
-> **The first release isn't on GitHub yet.** Until it is, get [unhand.zip from the website](https://unhand.pages.dev/unhand.zip). The GitHub link, the `gh` command and winget start working after that release.
-
 **Download [unhand.zip](https://github.com/PacifAIst/unhand/releases/latest/download/unhand.zip)**, extract it and open `unhand.exe`. It runs on Windows 10 and 11.
 
 > [!WARNING]
@@ -101,6 +98,8 @@ flowchart LR
 | ToDesk | Not tested yet |
 | Sunlogin (向日葵) | Not tested yet |
 | UU Remote (UU远程) | Not tested yet |
+
+After every change, a Windows machine at GitHub plays the scam against the finished program: a program moves the mouse, and the internet has to go and come back. This is [the rehearsal](xtask/src/rehearse.rs).
 
 ## Zero data
 

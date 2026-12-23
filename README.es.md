@@ -29,9 +29,6 @@ Unhand aparta esa mano. En cuanto una mano remota mueve el ratón, detiene el pu
 
 ## Instalar
 
-> [!NOTE]
-> **La primera versión aún no está publicada en GitHub.** Mientras tanto, descarga [unhand.zip desde la web](https://unhand.pages.dev/unhand.zip). El enlace de GitHub, la orden `gh` y winget funcionarán después de esa publicación.
-
 **Descarga [unhand.zip](https://github.com/PacifAIst/unhand/releases/latest/download/unhand.zip)**, extráelo y abre `unhand.exe`. Funciona en Windows 10 y 11.
 
 > [!WARNING]
@@ -101,6 +98,8 @@ flowchart LR
 | ToDesk | Sin probar |
 | Sunlogin (向日葵) | Sin probar |
 | UU Remote (UU远程) | Sin probar |
+
+Después de cada cambio, un Windows de GitHub representa la estafa contra el programa terminado: un programa mueve el ratón, e internet tiene que cortarse y volver. Este es [el ensayo](xtask/src/rehearse.rs).
 
 ## Cero datos
 

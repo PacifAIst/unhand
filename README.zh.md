@@ -29,9 +29,6 @@ Unhand 会把那只手拿开。远程的手一动鼠标，它就拦住光标，�
 
 ## 安装
 
-> [!NOTE]
-> **GitHub 上还没有发布第一个版本。** 在此之前，请从[网站下载 unhand.zip](https://unhand.pages.dev/unhand.zip)。GitHub 链接、`gh` 命令和 winget 要等发布之后才能使用。
-
 **下载 [unhand.zip](https://github.com/PacifAIst/unhand/releases/latest/download/unhand.zip)**，解压后打开 `unhand.exe`。适用于 Windows 10 和 11。
 
 > [!WARNING]
@@ -101,6 +98,8 @@ flowchart LR
 | ToDesk | 尚未测试 |
 | 向日葵（Sunlogin） | 尚未测试 |
 | UU远程 | 尚未测试 |
+
+每次改动之后，GitHub 上的一台 Windows 电脑都会对成品演练一次骗局：由程序移动鼠标，网络必须断开，然后恢复。这就是[演练代码](xtask/src/rehearse.rs)。
 
 ## 零数据
 

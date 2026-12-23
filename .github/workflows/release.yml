@@ -1,14 +1,14 @@
 name: Release
 
-# Push a tag such as v0.3.0 and GitHub builds the download from this source,
-# certifies that it did, and publishes it.
+# Publish a release on GitHub, with a tag such as v0.3.0. GitHub then builds the
+# download from this source, certifies that it did, and adds it to the release.
 #
 # If the repository has a secret called WINGET_TOKEN, it also offers the new version
 # to winget. The token is a classic one with the scope "public_repo", because
 # wingetcreate opens a pull request in microsoft/winget-pkgs with it.
 on:
-  push:
-    tags: ["v*"]
+  release:
+    types: [published]
 
 permissions:
   contents: write
@@ -31,31 +31,19 @@ jobs:
       - uses: actions/checkout@v7
       - name: Make sure that the tag and Cargo.toml agree
         run: test "$GITHUB_REF_NAME" = "v$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml)"
-      - name: Make sure that no page still says "not out yet"
-        run: |
-          grep --quiet '^released = true' site/zola.toml
-          ! grep --quiet '^> \[!NOTE\]' README.md README.es.md README.zh.md
       - run: rustup toolchain install 1.97.0 --profile minimal
       - run: cargo test --workspace --locked
       - run: cargo xtask package
-      - name: Open the download, the way a visitor would
-        shell: pwsh
-        run: |
-          Expand-Archive target/unhand.zip target/opened
-          $unhand = Start-Process target/opened/Unhand/unhand.exe -PassThru
-          Start-Sleep -Seconds 8
-          if ($unhand.HasExited) { throw "It closed by itself, with code $($unhand.ExitCode)" }
-          Stop-Process -Id $unhand.Id
+      - name: Play the scam against it
+        run: cargo xtask rehearse
       - uses: actions/attest@v4
         with:
           subject-path: target/unhand.zip
-      - name: Publish the download
+      - name: Add the download to the release
         run: |
-          cp packaging/release-notes.md target
           cd target
           sha256sum unhand.zip > SHA256SUMS.txt
-          gh release create "$GITHUB_REF_NAME" unhand.zip SHA256SUMS.txt \
-            --title "Unhand ${GITHUB_REF_NAME#v}" --notes-file release-notes.md --generate-notes
+          gh release upload "$GITHUB_REF_NAME" unhand.zip SHA256SUMS.txt
         env:
           GH_TOKEN: ${{ github.token }}
       - name: Offer it to winget
