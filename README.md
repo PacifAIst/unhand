@@ -29,6 +29,9 @@ Unhand takes that hand off. The moment a remote hand moves the mouse, it stops t
 
 ## Install
 
+> [!NOTE]
+> **The first release isn't on GitHub yet.** Until it is, get [unhand.zip from the website](https://unhand.pages.dev/unhand.zip). The GitHub link, the `gh` command and winget start working after that release.
+
 **Download [unhand.zip](https://github.com/PacifAIst/unhand/releases/latest/download/unhand.zip)**, extract it and open `unhand.exe`. It runs on Windows 10 and 11.
 
 > [!WARNING]

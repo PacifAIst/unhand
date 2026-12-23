@@ -29,6 +29,9 @@ Unhand 会把那只手拿开。远程的手一动鼠标，它就拦住光标，�
 
 ## 安装
 
+> [!NOTE]
+> **GitHub 上还没有发布第一个版本。** 在此之前，请从[网站下载 unhand.zip](https://unhand.pages.dev/unhand.zip)。GitHub 链接、`gh` 命令和 winget 要等发布之后才能使用。
+
 **下载 [unhand.zip](https://github.com/PacifAIst/unhand/releases/latest/download/unhand.zip)**，解压后打开 `unhand.exe`。适用于 Windows 10 和 11。
 
 > [!WARNING]

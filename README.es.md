@@ -29,6 +29,9 @@ Unhand aparta esa mano. En cuanto una mano remota mueve el ratón, detiene el pu
 
 ## Instalar
 
+> [!NOTE]
+> **La primera versión aún no está publicada en GitHub.** Mientras tanto, descarga [unhand.zip desde la web](https://unhand.pages.dev/unhand.zip). El enlace de GitHub, la orden `gh` y winget funcionarán después de esa publicación.
+
 **Descarga [unhand.zip](https://github.com/PacifAIst/unhand/releases/latest/download/unhand.zip)**, extráelo y abre `unhand.exe`. Funciona en Windows 10 y 11.
 
 > [!WARNING]
