@@ -41,13 +41,13 @@ Unhand 会把那只手拿开。远程的手一动鼠标，它就拦住光标，�
 
 如果 Windows 11 提示被**智能应用控制**（Smart App Control）阻止，那么在 Unhand 有签名之前，它无法在那台电脑上运行。
 
-**使用 winget**：在终端里输入下面的命令，然后输入 `unhand` 打开它。
+**用命令安装**：打开 PowerShell，粘贴下面这一行，然后按回车。它会下载 Unhand，放进你的程序文件夹并打开。
 
-```sh
-winget install PacifAIst.Unhand
+```powershell
+$z="$env:TEMP\unhand.zip"; irm https://unhand.space/unhand.zip -OutFile $z; Expand-Archive $z "$env:LOCALAPPDATA\Programs" -Force; start "$env:LOCALAPPDATA\Programs\Unhand\unhand.exe"
 ```
 
-这样安装应该不会出现蓝色窗口。等 Microsoft 接受这个软件包后，这条命令就可以使用。
+如果 Windows 弹出警告，请按上面的步骤处理。之后你还可以点开时钟旁边的 Unhand，写上该打给谁。绝不要因为电话里的人要求就粘贴命令。
 
 ## 为什么需要它
 

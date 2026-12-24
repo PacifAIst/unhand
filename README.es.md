@@ -41,13 +41,13 @@ Unhand aparta esa mano. En cuanto una mano remota mueve el ratón, detiene el pu
 
 Si Windows 11 dice que lo ha bloqueado **Smart App Control**, el control de aplicaciones inteligentes, Unhand no podrá abrirse en ese PC hasta que esté firmado.
 
-**Con winget**, escribe esto en un terminal, y después `unhand` para abrirlo:
+**Con un comando.** Abre PowerShell, pega esta línea y pulsa Intro. Descarga Unhand, lo pone en tu carpeta de programas y lo abre:
 
-```sh
-winget install PacifAIst.Unhand
+```powershell
+$z="$env:TEMP\unhand.zip"; irm https://unhand.space/unhand.zip -OutFile $z; Expand-Archive $z "$env:LOCALAPPDATA\Programs" -Force; start "$env:LOCALAPPDATA\Programs\Unhand\unhand.exe"
 ```
 
-Así la ventana azul no debería aparecer. La orden empezará a funcionar cuando Microsoft haya aceptado el paquete.
+Si Windows te avisa, responde como arriba. Después, si quieres, abre Unhand junto al reloj y escribe a quién llamar. Nunca pegues un comando porque te lo pidan por teléfono.
 
 ## Por qué hace falta
 

@@ -41,13 +41,13 @@ Unhand takes that hand off. The moment a remote hand moves the mouse, it stops t
 
 If Windows 11 says that **Smart App Control** blocked it, Unhand can't run on that PC until it is signed.
 
-**With winget**, type this in a terminal, and then `unhand` to open it:
+**With a command.** Open PowerShell, paste this line and press Enter. It downloads Unhand, puts it in your programs folder and opens it:
 
-```sh
-winget install PacifAIst.Unhand
+```powershell
+$z="$env:TEMP\unhand.zip"; irm https://unhand.space/unhand.zip -OutFile $z; Expand-Archive $z "$env:LOCALAPPDATA\Programs" -Force; start "$env:LOCALAPPDATA\Programs\Unhand\unhand.exe"
 ```
 
-The blue window shouldn't appear this way. The command starts working once Microsoft has accepted the package.
+If Windows warns you, answer as above. Then, if you like, open Unhand by the clock and write who to call. Never paste a command because a caller tells you to.
 
 ## Why it's needed
 
