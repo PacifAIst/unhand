@@ -1,4 +1,4 @@
-//! Unhand's real decision code, for the demo on <https://unhand.pages.dev>.
+//! Unhand's real decision code, for the demo on <https://unhand.space>.
 //!
 //! The page says what the visitor's mouse did, and [`Guard`] answers exactly as
 //! it would on a PC.

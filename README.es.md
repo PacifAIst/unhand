@@ -1,7 +1,7 @@
 <p align="right"><a href="README.md">English</a> | <b>Español</b> | <a href="README.zh.md">简体中文</a></p>
 
 <p align="center">
-  <a href="https://unhand.pages.dev/es/"><img src="assets/hero.es.svg" width="880" alt="Animación: una mano punteada con la etiqueta «no está en casa» se acerca al botón Enviar de una página de banco. El cable de red salta de la pared y la mano desaparece. Un aviso tranquilo le pide que cuelgue y llame a Ana. Lo hace, y con un clic de su propia mano vuelve a conectarse."></a>
+  <a href="https://unhand.space/es/"><img src="assets/hero.es.svg" width="880" alt="Animación: una mano punteada con la etiqueta «no está en casa» se acerca al botón Enviar de una página de banco. El cable de red salta de la pared y la mano desaparece. Un aviso tranquilo le pide que cuelgue y llame a Ana. Lo hace, y con un clic de su propia mano vuelve a conectarse."></a>
 </p>
 
 <h1 align="center">Unhand</h1>
@@ -13,7 +13,7 @@
 
 <p align="center"><a href="https://whydonate.com/fundraising/support-100-free-open-source-github-repositories"><img src="assets/donate.es.svg" height="56" alt="Donar"></a></p>
 
-<p align="center"><a href="https://unhand.pages.dev/es/">unhand.pages.dev</a>: haz de estafador y mira hasta dónde llegas</p>
+<p align="center"><a href="https://unhand.space/es/">unhand.space</a>: haz de estafador y mira hasta dónde llegas</p>
 
 Un hombre llama a tu madre. Dice que es de su banco y la convence para que abra un programa de control remoto, como AnyDesk o TeamViewer, «para arreglarlo». Ahora la mano de él está en el ratón, y los ahorros de ella, en la pantalla.
 
@@ -28,9 +28,6 @@ Unhand aparta esa mano. En cuanto una mano remota mueve el ratón, detiene el pu
 > Esta es una versión temprana. Hasta ahora se ha probado un programa remoto en un PC real, y lo detectó. [Pruébalo tú](#pruébalo) antes de confiar en él.
 
 ## Instalar
-
-> [!NOTE]
-> **La primera versión aún no está publicada en GitHub.** Mientras tanto, descarga [unhand.zip desde la web](https://unhand.pages.dev/unhand.zip). El enlace de GitHub, la orden `gh` y winget funcionarán después de esa publicación.
 
 **Descarga [unhand.zip](https://github.com/PacifAIst/unhand/releases/latest/download/unhand.zip)**, extráelo y abre `unhand.exe`. Funciona en Windows 10 y 11.
 
@@ -56,7 +53,7 @@ Así la ventana azul no debería aparecer. La orden empezará a funcionar cuando
 
 En Estados Unidos, las personas de 60 años o más denunciaron pérdidas de [7.750 millones de dólares por delitos en internet en 2025](https://www.housingwire.com/articles/fbi-seniors-cybercrime-2025/), un 59 % más que el año anterior. El falso soporte técnico fue el segundo tipo más caro.
 
-**Si está pasando ahora mismo:** desconecta internet en el ordenador, cuelga y llama al banco al número que figura en la tarjeta. En España, el [017 de INCIBE](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transformacion-digital-y-funcion-publica/paginas/2026/140726-telefono-017-ayuda-ciberseguridad.aspx) ayuda gratis y de forma confidencial. [Los cinco pasos, en orden](https://unhand.pages.dev/es/estafador-en-mi-ordenador/)
+**Si está pasando ahora mismo:** desconecta internet en el ordenador, cuelga y llama al banco al número que figura en la tarjeta. En España, el [017 de INCIBE](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transformacion-digital-y-funcion-publica/paginas/2026/140726-telefono-017-ayuda-ciberseguridad.aspx) ayuda gratis y de forma confidencial. [Los cinco pasos, en orden](https://unhand.space/es/estafador-en-mi-ordenador/)
 
 ## Cómo funciona
 
@@ -101,6 +98,8 @@ flowchart LR
 | ToDesk | Sin probar |
 | Sunlogin (向日葵) | Sin probar |
 | UU Remote (UU远程) | Sin probar |
+
+Después de cada cambio, un Windows de GitHub representa la estafa contra el programa terminado: un programa mueve el ratón, e internet tiene que cortarse y volver. Este es [el ensayo](xtask/src/rehearse.rs).
 
 ## Cero datos
 

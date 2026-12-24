@@ -8,7 +8,7 @@ edition = "2024"
 rust-version = "1.97"
 license = "AGPL-3.0-only"
 repository = "https://github.com/PacifAIst/unhand"
-homepage = "https://unhand.pages.dev"
+homepage = "https://unhand.space"
 
 [workspace.dependencies]
 unhand-core = { path = "crates/unhand-core" }

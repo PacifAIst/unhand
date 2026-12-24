@@ -1,7 +1,7 @@
 <p align="right"><a href="README.md">English</a> | <a href="README.es.md">Español</a> | <b>简体中文</b></p>
 
 <p align="center">
-  <a href="https://unhand.pages.dev/zh/"><img src="assets/hero.zh.svg" width="880" alt="动画：一只标着“不在这里”的虚线手滑向银行页面的转账按钮。网线从墙上弹开，那只手随即消失。一条平静的提示请她挂断电话，再打给小安。她照做了，再用自己的手点一下，重新联网。"></a>
+  <a href="https://unhand.space/zh/"><img src="assets/hero.zh.svg" width="880" alt="动画：一只标着“不在这里”的虚线手滑向银行页面的转账按钮。网线从墙上弹开，那只手随即消失。一条平静的提示请她挂断电话，再打给小安。她照做了，再用自己的手点一下，重新联网。"></a>
 </p>
 
 <h1 align="center">Unhand 松手</h1>
@@ -13,7 +13,7 @@
 
 <p align="center"><a href="https://whydonate.com/fundraising/support-100-free-open-source-github-repositories"><img src="assets/donate.zh.svg" height="56" alt="捐赠"></a></p>
 
-<p align="center"><a href="https://unhand.pages.dev/zh/">unhand.pages.dev</a>：扮演骗子，看看你能走多远</p>
+<p align="center"><a href="https://unhand.space/zh/">unhand.space</a>：扮演骗子，看看你能走多远</p>
 
 有个男人打电话给你妈妈，自称是银行的人，哄她打开向日葵、ToDesk 或 AnyDesk 这样的远程控制软件“处理问题”。现在，他的手握着她的鼠标，她的积蓄就在屏幕上。
 
@@ -28,9 +28,6 @@ Unhand 会把那只手拿开。远程的手一动鼠标，它就拦住光标，�
 > 这是早期版本。目前在真实电脑上测试过一款远程工具，成功识破。请先[亲自测试](#测试)，再依靠它。
 
 ## 安装
-
-> [!NOTE]
-> **GitHub 上还没有发布第一个版本。** 在此之前，请从[网站下载 unhand.zip](https://unhand.pages.dev/unhand.zip)。GitHub 链接、`gh` 命令和 winget 要等发布之后才能使用。
 
 **下载 [unhand.zip](https://github.com/PacifAIst/unhand/releases/latest/download/unhand.zip)**，解压后打开 `unhand.exe`。适用于 Windows 10 和 11。
 
@@ -56,7 +53,7 @@ winget install PacifAIst.Unhand
 
 2025 年，美国 60 岁及以上的人报告的[网络犯罪损失达 77.5 亿美元](https://www.housingwire.com/articles/fbi-seniors-cybercrime-2025/)，比前一年多 59%。冒充技术支持和客服是损失第二大的类型。
 
-**如果正在发生**：断开电脑的网络，挂断电话，再拨打银行卡背面的客服电话。在中国大陆，可以[拨打 96110 咨询，或拨打 110 报警](https://m.thepaper.cn/newsDetail_forward_32779995)。请看[按顺序的五个步骤](https://unhand.pages.dev/zh/scammer-in-my-computer/)。
+**如果正在发生**：断开电脑的网络，挂断电话，再拨打银行卡背面的客服电话。在中国大陆，可以[拨打 96110 咨询，或拨打 110 报警](https://m.thepaper.cn/newsDetail_forward_32779995)。请看[按顺序的五个步骤](https://unhand.space/zh/scammer-in-my-computer/)。
 
 ## 工作原理
 
@@ -101,6 +98,8 @@ flowchart LR
 | ToDesk | 尚未测试 |
 | 向日葵（Sunlogin） | 尚未测试 |
 | UU远程 | 尚未测试 |
+
+每次改动之后，GitHub 上的一台 Windows 电脑都会对成品演练一次骗局：由程序移动鼠标，网络必须断开，然后恢复。这就是[演练代码](xtask/src/rehearse.rs)。
 
 ## 零数据
 

@@ -1,4 +1,4 @@
-//! Builds <https://unhand.pages.dev> into `site/public`, a folder that Cloudflare Pages
+//! Builds <https://unhand.space> into `site/public`, a folder that Cloudflare Pages
 //! can publish as it is.
 //!
 //! It needs [Zola](https://www.getzola.org) and the browser target:

@@ -30,9 +30,7 @@
       "url": {{ section.permalink | json_encode() | safe }},
       "applicationCategory": "SecurityApplication",
       "operatingSystem": "Windows 10, Windows 11",
-      {%- if links.released %}
       "downloadUrl": {{ links.download | json_encode() | safe }},
-      {%- endif %}
       "license": "https://www.gnu.org/licenses/agpl-3.0.html",
       "isAccessibleForFree": true,
       "offers": { "@type": "Offer", "price": 0, "priceCurrency": "EUR" },
@@ -55,13 +53,17 @@
   <div class="pitch">
     <h1>{% for line in x.slogan %}<span>{{ line }}</span> {% endfor %}<small>{{ x.what | safe }}</small></h1>
     <p>{{ x.lead }}</p>
-    {%- if links.released %}
     <a class="button" href="{{ links.download | safe }}">{{ x.download }}</a>
+    <button class="textual" popovertarget="command">{{ x.command[0] }}</button>
+    <div class="command" id="command" popover role="dialog" aria-labelledby="command-title">
+      <h2 id="command-title">{{ x.command[1] }}</h2>
+      <p>{{ x.command[2] }}</p>
+      <div class="line"><code tabindex="0">{{ links.command }}</code></div>
+      <button class="button copy" data-done="{{ x.command[4] }}">{{ x.command[3] }}</button>
+      <button class="textual" popovertarget="command" popovertargetaction="hide">{{ x.command[6] }}</button>
+      <p class="care">{{ x.command[5] }}</p>
+    </div>
     <p class="popup"><strong>{{ x.popup[0] }}</strong> {{ x.popup[1] }}</p>
-    {%- else %}
-    <a class="button" href="{{ links.repo | safe }}">{{ x.soon[0] }}</a>
-    <p class="popup"><strong>{{ x.soon[1] }}</strong> {{ x.soon[2] }}</p>
-    {%- endif %}
     <p class="status">{{ x.status }}</p>
   </div>
 
