@@ -41,7 +41,7 @@
 <link rel="icon" href="{{ up }}made/favicon.svg" type="image/svg+xml" sizes="any">
 <link rel="apple-touch-icon" href="{{ up }}made/icon-180.png">
 <link rel="preload" href="{{ up }}fonts/atkinson-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{{ up }}unhand.css">
+<link rel="stylesheet" href="{{ up }}unhand.css?v={{ get_hash(path="unhand.css", sha_type=256, base64=false) | truncate(length=10, end="") }}">
 {%- block head %}{% endblock %}
 </head>
 <body>
