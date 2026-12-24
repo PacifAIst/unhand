@@ -54,6 +54,15 @@
     <h1>{% for line in x.slogan %}<span>{{ line }}</span> {% endfor %}<small>{{ x.what | safe }}</small></h1>
     <p>{{ x.lead }}</p>
     <a class="button" href="{{ links.download | safe }}">{{ x.download }}</a>
+    <button class="textual" popovertarget="command">{{ x.command[0] }}</button>
+    <div class="command" id="command" popover role="dialog" aria-labelledby="command-title">
+      <h2 id="command-title">{{ x.command[1] }}</h2>
+      <p>{{ x.command[2] }}</p>
+      <div class="line"><code tabindex="0">{{ links.command }}</code></div>
+      <button class="button copy" data-done="{{ x.command[4] }}">{{ x.command[3] }}</button>
+      <button class="textual" popovertarget="command" popovertargetaction="hide">{{ x.command[6] }}</button>
+      <p class="care">{{ x.command[5] }}</p>
+    </div>
     <p class="popup"><strong>{{ x.popup[0] }}</strong> {{ x.popup[1] }}</p>
     <p class="status">{{ x.status }}</p>
   </div>

@@ -16,6 +16,8 @@ title = "Unhand 松手"
 [extra]
 maker = "https://github.com/PacifAIst"
 repo = "https://github.com/PacifAIst/unhand"
+# One line for PowerShell: fetch the download, unpack it, open it.
+command = '''$z="$env:TEMP\unhand.zip"; irm https://unhand.space/unhand.zip -OutFile $z; Expand-Archive $z "$env:LOCALAPPDATA\Programs" -Force; start "$env:LOCALAPPDATA\Programs\Unhand\unhand.exe"'''
 download = "https://github.com/PacifAIst/unhand/releases/latest/download/unhand.zip"
 donate = "https://whydonate.com/fundraising/support-100-free-open-source-github-repositories"
 

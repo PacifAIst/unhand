@@ -7,6 +7,7 @@ slogan = ["Your space.", "Only your hands."]
 what = "Unhand stops remote-access scams on Windows PCs."
 lead = "A scammer talks your mum into opening a remote-control app. Unhand takes his hand off her mouse, cuts the internet and asks her to call you."
 download = "Download for Windows"
+command = ["Install with a command", "One line and it's running", "Open PowerShell from the Start menu, paste this and press Enter. It downloads Unhand, unpacks it and opens it. Windows then asks for permission: press \"Yes\".", "Copy", "Copied!", "Never paste a command because a caller tells you to. Scammers do that too.", "Close"]
 popup = ["Windows will show a blue warning.", "Unhand isn't signed yet. Press \"More info\", then \"Run anyway\"."]
 status = "Free, for Windows 10 and 11. This is an early version, so try it before you rely on it."
 picture = "A dashed hand labelled 'not in the room' presses Send on a bank page. Your space. Only your hands."

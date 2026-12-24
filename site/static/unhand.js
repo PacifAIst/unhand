@@ -1,3 +1,20 @@
+// The copy button in the box with the command.
+const command = document.querySelector("#command");
+const copy = command.querySelector(".copy");
+const label = copy.textContent;
+
+copy.addEventListener("click", async () => {
+  const code = command.querySelector("code");
+  try {
+    await navigator.clipboard.writeText(code.textContent);
+    copy.textContent = copy.dataset.done;
+    setTimeout(() => { copy.textContent = label; }, 2000);
+  } catch {
+    // The browser keeps the clipboard to itself, so the line is ready for Ctrl+C.
+    getSelection().selectAllChildren(code);
+  }
+});
+
 // The demo. Whether to pull the plug is decided by Unhand's own Rust code in
 // unhand.wasm. This file only moves the pictures.
 
