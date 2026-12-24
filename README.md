@@ -1,7 +1,7 @@
 <p align="right"><b>English</b> | <a href="README.es.md">Español</a> | <a href="README.zh.md">简体中文</a></p>
 
 <p align="center">
-  <a href="https://unhand.pages.dev"><img src="assets/hero.en.svg" width="880" alt="Animation: a dashed hand labelled 'not in the room' slides towards the Send button on a bank page. The network plug jumps out of the wall and the hand is gone. A calm warning asks her to hang up and call Ana. She does, and one click of her own hand connects her again."></a>
+  <a href="https://unhand.space"><img src="assets/hero.en.svg" width="880" alt="Animation: a dashed hand labelled 'not in the room' slides towards the Send button on a bank page. The network plug jumps out of the wall and the hand is gone. A calm warning asks her to hang up and call Ana. She does, and one click of her own hand connects her again."></a>
 </p>
 
 <h1 align="center">Unhand</h1>
@@ -13,7 +13,7 @@
 
 <p align="center"><a href="https://whydonate.com/fundraising/support-100-free-open-source-github-repositories"><img src="assets/donate.en.svg" height="56" alt="Donate"></a></p>
 
-<p align="center"><a href="https://unhand.pages.dev">unhand.pages.dev</a>: play the scammer and see how far you get</p>
+<p align="center"><a href="https://unhand.space">unhand.space</a>: play the scammer and see how far you get</p>
 
 A man phones your mum. He says he's from her bank, and he gets her to open a remote-control app such as AnyDesk or TeamViewer "to fix it". Now his hand is on her mouse and her savings are on the screen.
 
@@ -53,7 +53,7 @@ The blue window shouldn't appear this way. The command starts working once Micro
 
 Americans aged 60 and over reported losing [$7.75 billion to online crime in 2025](https://www.housingwire.com/articles/fbi-seniors-cybercrime-2025/), 59% more than the year before. Fake tech and customer support was the second most costly kind.
 
-**If it's happening right now:** switch off the computer's internet, hang up, and call the bank on the number printed on the card. [All five steps, in order](https://unhand.pages.dev/scammer-in-my-computer/)
+**If it's happening right now:** switch off the computer's internet, hang up, and call the bank on the number printed on the card. [All five steps, in order](https://unhand.space/scammer-in-my-computer/)
 
 ## How it works
 

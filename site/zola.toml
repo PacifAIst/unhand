@@ -1,6 +1,6 @@
 # Where the site lives. Links, search engines and shared pictures all go by this
 # address, so change it here, and only here, once the site gets a domain of its own.
-base_url = "https://unhand.pages.dev"
+base_url = "https://unhand.space"
 title = "Unhand"
 default_language = "en"
 compile_sass = false

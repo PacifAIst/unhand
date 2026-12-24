@@ -1,7 +1,7 @@
 <p align="right"><a href="README.md">English</a> | <b>Español</b> | <a href="README.zh.md">简体中文</a></p>
 
 <p align="center">
-  <a href="https://unhand.pages.dev/es/"><img src="assets/hero.es.svg" width="880" alt="Animación: una mano punteada con la etiqueta «no está en casa» se acerca al botón Enviar de una página de banco. El cable de red salta de la pared y la mano desaparece. Un aviso tranquilo le pide que cuelgue y llame a Ana. Lo hace, y con un clic de su propia mano vuelve a conectarse."></a>
+  <a href="https://unhand.space/es/"><img src="assets/hero.es.svg" width="880" alt="Animación: una mano punteada con la etiqueta «no está en casa» se acerca al botón Enviar de una página de banco. El cable de red salta de la pared y la mano desaparece. Un aviso tranquilo le pide que cuelgue y llame a Ana. Lo hace, y con un clic de su propia mano vuelve a conectarse."></a>
 </p>
 
 <h1 align="center">Unhand</h1>
@@ -13,7 +13,7 @@
 
 <p align="center"><a href="https://whydonate.com/fundraising/support-100-free-open-source-github-repositories"><img src="assets/donate.es.svg" height="56" alt="Donar"></a></p>
 
-<p align="center"><a href="https://unhand.pages.dev/es/">unhand.pages.dev</a>: haz de estafador y mira hasta dónde llegas</p>
+<p align="center"><a href="https://unhand.space/es/">unhand.space</a>: haz de estafador y mira hasta dónde llegas</p>
 
 Un hombre llama a tu madre. Dice que es de su banco y la convence para que abra un programa de control remoto, como AnyDesk o TeamViewer, «para arreglarlo». Ahora la mano de él está en el ratón, y los ahorros de ella, en la pantalla.
 
@@ -53,7 +53,7 @@ Así la ventana azul no debería aparecer. La orden empezará a funcionar cuando
 
 En Estados Unidos, las personas de 60 años o más denunciaron pérdidas de [7.750 millones de dólares por delitos en internet en 2025](https://www.housingwire.com/articles/fbi-seniors-cybercrime-2025/), un 59 % más que el año anterior. El falso soporte técnico fue el segundo tipo más caro.
 
-**Si está pasando ahora mismo:** desconecta internet en el ordenador, cuelga y llama al banco al número que figura en la tarjeta. En España, el [017 de INCIBE](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transformacion-digital-y-funcion-publica/paginas/2026/140726-telefono-017-ayuda-ciberseguridad.aspx) ayuda gratis y de forma confidencial. [Los cinco pasos, en orden](https://unhand.pages.dev/es/estafador-en-mi-ordenador/)
+**Si está pasando ahora mismo:** desconecta internet en el ordenador, cuelga y llama al banco al número que figura en la tarjeta. En España, el [017 de INCIBE](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transformacion-digital-y-funcion-publica/paginas/2026/140726-telefono-017-ayuda-ciberseguridad.aspx) ayuda gratis y de forma confidencial. [Los cinco pasos, en orden](https://unhand.space/es/estafador-en-mi-ordenador/)
 
 ## Cómo funciona
 
