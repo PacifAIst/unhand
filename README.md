@@ -29,7 +29,7 @@ Unhand takes that hand off. The moment a remote hand moves the mouse, it stops t
 
 ## Install
 
-**Download [unhand.zip](https://unhand.pages.dev/unhand.zip)**, extract it and open `unhand.exe`. It runs on Windows 10 and 11.
+**Download [unhand.zip](https://github.com/PacifAIst/unhand/releases/latest/download/unhand.zip)**, extract it and open `unhand.exe`. It runs on Windows 10 and 11.
 
 > [!WARNING]
 > **Windows will warn you twice.** Unhand isn't signed yet, so Windows doesn't know it.
@@ -37,7 +37,7 @@ Unhand takes that hand off. The moment a remote hand moves the mouse, it stops t
 > 1. A blue window says **Windows protected your PC**. Press **More info**, then **Run anyway**.
 > 2. A second window asks about an app from an **unknown publisher**. Press **Yes**, because only an administrator may cut the internet.
 >
-> Do this only with a file from here. GitHub builds the ones on the [releases page](https://github.com/PacifAIst/unhand/releases) itself, and `gh attestation verify unhand.zip --repo PacifAIst/unhand` proves that yours came from this source.
+> Do this only with a file from this page. `gh attestation verify unhand.zip --repo PacifAIst/unhand` proves that GitHub built yours from this source.
 
 If Windows 11 says that **Smart App Control** blocked it, Unhand can't run on that PC until it is signed.
 

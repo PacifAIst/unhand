@@ -29,7 +29,7 @@ Unhand aparta esa mano. En cuanto una mano remota mueve el ratón, detiene el pu
 
 ## Instalar
 
-**Descarga [unhand.zip](https://unhand.pages.dev/unhand.zip)**, extráelo y abre `unhand.exe`. Funciona en Windows 10 y 11.
+**Descarga [unhand.zip](https://github.com/PacifAIst/unhand/releases/latest/download/unhand.zip)**, extráelo y abre `unhand.exe`. Funciona en Windows 10 y 11.
 
 > [!WARNING]
 > **Windows te avisará dos veces.** Unhand aún no está firmado, así que Windows no lo conoce.
@@ -37,7 +37,7 @@ Unhand aparta esa mano. En cuanto una mano remota mueve el ratón, detiene el pu
 > 1. Una ventana azul dice **Windows protegió su PC**. Pulsa **Más información** y luego **Ejecutar de todas formas**.
 > 2. Una segunda ventana pregunta por una aplicación de un **editor desconocido**. Pulsa **Sí**, porque solo un administrador puede cortar internet.
 >
-> Hazlo solo con un archivo de aquí. Los de la [página de versiones](https://github.com/PacifAIst/unhand/releases) los compila el propio GitHub, y `gh attestation verify unhand.zip --repo PacifAIst/unhand` demuestra que el tuyo salió de este código.
+> Hazlo solo con un archivo de esta página. `gh attestation verify unhand.zip --repo PacifAIst/unhand` demuestra que GitHub compiló el tuyo a partir de este código.
 
 Si Windows 11 dice que lo ha bloqueado **Smart App Control**, el control de aplicaciones inteligentes, Unhand no podrá abrirse en ese PC hasta que esté firmado.
 

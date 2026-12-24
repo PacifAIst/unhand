@@ -29,7 +29,7 @@ Unhand 会把那只手拿开。远程的手一动鼠标，它就拦住光标，�
 
 ## 安装
 
-**下载 [unhand.zip](https://unhand.pages.dev/unhand.zip)**，解压后打开 `unhand.exe`。适用于 Windows 10 和 11。
+**下载 [unhand.zip](https://github.com/PacifAIst/unhand/releases/latest/download/unhand.zip)**，解压后打开 `unhand.exe`。适用于 Windows 10 和 11。
 
 > [!WARNING]
 > **Windows 会警告你两次**。Unhand 还没有签名，所以 Windows 不认识它。
@@ -37,7 +37,7 @@ Unhand 会把那只手拿开。远程的手一动鼠标，它就拦住光标，�
 > 1. 蓝色窗口会说 **Windows 已保护你的电脑**。请点**更多信息**，再点**仍要运行**。
 > 2. 第二个窗口会询问来自**未知发布者**的应用。请点**是**，因为只有管理员才能切断网络。
 >
-> 请只对从这里下载的文件这样做。[发布页面](https://github.com/PacifAIst/unhand/releases)上的文件由 GitHub 自己构建，运行 `gh attestation verify unhand.zip --repo PacifAIst/unhand` 可以证明你的文件来自这份源代码。
+> 请只对从本页下载的文件这样做。运行 `gh attestation verify unhand.zip --repo PacifAIst/unhand` 可以证明你的文件是 GitHub 用这份源代码构建的。
 
 如果 Windows 11 提示被**智能应用控制**（Smart App Control）阻止，那么在 Unhand 有签名之前，它无法在那台电脑上运行。
 
