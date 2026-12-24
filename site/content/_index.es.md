@@ -4,12 +4,12 @@ description = "Guardián gratuito y de código abierto para Windows 10 y 11. En 
 
 [extra]
 slogan = ["Tu espacio,", "solo en tus manos."]
-what = "Unhand frena las estafas de acceso remoto en Windows."
-lead = "Un estafador convence a tu madre para que abra un programa de control remoto. Unhand aparta esa mano de su ratón, corta internet y le pide que te llame."
-download = "Descargar para Windows"
-command = ["Instalar con un comando", "Una línea y ya está en marcha", "Abre PowerShell desde el menú Inicio, pega esto y pulsa Intro. Descarga Unhand, lo descomprime y lo abre. Después Windows pide permiso: pulsa «Sí».", "Copiar", "¡Copiado!", "Nunca pegues un comando porque te lo pida alguien por teléfono. Los estafadores también hacen eso.", "Cerrar"]
-popup = ["Windows mostrará un aviso azul.", "Unhand aún no está firmado. Pulsa «Más información» y luego «Ejecutar de todas formas»."]
-status = "Gratis, para Windows 10 y 11. Es una versión temprana: pruébala antes de confiar en ella."
+what = "Frena las estafas de acceso remoto."
+lead = "Un estafador maneja el ratón de tu madre. Unhand lo frena, corta internet y le pide que te llame."
+download = "Descargar gratis"
+command = ["Con un comando", "Una línea y en marcha", ["Abre PowerShell, pega esta línea y pulsa Intro.", "Si Windows te avisa, pulsa «Más información» y «Ejecutar de todas formas». Di «Sí» si pide permiso.", "Opcional: abre Unhand junto al reloj y escribe a quién llamar."], "Copiar", "¡Copiado!", "Nunca pegues un comando porque te lo pidan por teléfono.", "Cerrar"]
+popup = ["Windows mostrará un aviso azul.", "Pulsa «Más información» y «Ejecutar de todas formas»."]
+status = "Gratis, para Windows 10 y 11. Versión temprana: pruébala."
 picture = "Una mano punteada con la etiqueta «no está en casa» pulsa Enviar en la página de un banco. Tu espacio, solo en tus manos."
 donate = "Donar"
 

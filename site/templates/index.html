@@ -57,7 +57,7 @@
     <button class="textual" popovertarget="command">{{ x.command[0] }}</button>
     <div class="command" id="command" popover role="dialog" aria-labelledby="command-title">
       <h2 id="command-title">{{ x.command[1] }}</h2>
-      <p>{{ x.command[2] }}</p>
+      <ol>{% for step in x.command[2] %}<li>{{ step }}</li>{% endfor %}</ol>
       <div class="line"><code tabindex="0">{{ links.command }}</code></div>
       <button class="button copy" data-done="{{ x.command[4] }}">{{ x.command[3] }}</button>
       <button class="textual" popovertarget="command" popovertargetaction="hide">{{ x.command[6] }}</button>
