@@ -49,6 +49,7 @@ img { display: block; }
 .top nav a { text-decoration: none; }
 .top nav a:hover, .top nav [aria-current] { text-decoration: underline; text-decoration-thickness: 2px; }
 
+@media (min-width: 52.01rem) { body { zoom: .82; } .lost { min-height: calc(100vh / .82) !important; } }
 @media (min-width: 1100px) { .hero { min-height: 42.45rem; } }
 .hero { display: grid; grid-template-columns: 1fr 1.36fr; align-items: end; gap: 2rem 3rem; padding: 1.4rem var(--side) 0; overflow: hidden; }
 /* The space below keeps the text off the desk, which reaches across the whole page. */

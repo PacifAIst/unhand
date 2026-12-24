@@ -67,7 +67,9 @@ function report(motion, event) {
 function follow(event) {
   const box = screen.getBoundingClientRect();
   const x = event.clientX - box.left;
-  hand.style.translate = `${x}px ${event.clientY - box.top}px`;
+  // The page is drawn smaller on computers, so window pixels become page pixels.
+  const scale = box.width / screen.offsetWidth;
+  hand.style.translate = `${x / scale}px ${(event.clientY - box.top) / scale}px`;
   hand.classList.toggle("left", x > box.width * 0.6);
   demo.classList.add("inside");
 }
