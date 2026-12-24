@@ -4,7 +4,7 @@ description = "Guardián gratuito y de código abierto para Windows 10 y 11. En 
 
 [extra]
 slogan = ["Tu espacio,", "solo en tus manos."]
-what = "Frena las estafas de acceso remoto."
+what = "Frena las estafas de acceso remoto en Windows."
 lead = "Un estafador maneja el ratón de tu madre. Unhand lo frena, corta internet y le pide que te llame."
 download = "Descargar gratis"
 command = ["Con un comando", "Una línea y en marcha", ["Abre PowerShell, pega esta línea y pulsa Intro.", "Si Windows te avisa, pulsa «Más información» y «Ejecutar de todas formas». Di «Sí» si pide permiso.", "Opcional: abre Unhand junto al reloj y escribe a quién llamar."], "Copiar", "¡Copiado!", "Nunca pegues un comando porque te lo pidan por teléfono.", "Cerrar"]
