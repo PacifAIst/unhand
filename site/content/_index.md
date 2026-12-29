@@ -6,6 +6,7 @@ description = "Free, open-source guard for Windows 10 and 11. The moment a scamm
 slogan = ["Your space.", "Only your hands."]
 what = "Stops remote-access scams on Windows."
 lead = "A scammer moves your mum's mouse. Unhand stops him, cuts the internet and asks her to call you."
+watch = "Watch it in 15 seconds"
 download = "Free download"
 command = ["Use a command", "One line and it's running", ["Open PowerShell, paste this line and press Enter.", "If Windows warns you, press \"More info\", then \"Run anyway\". Say \"Yes\" if it asks for permission.", "Optional: open Unhand by the clock and write who to call."], "Copy", "Copied!", "Never paste a command because a caller tells you to.", "Close"]
 popup = ["Windows shows a blue warning.", "Press \"More info\", then \"Run anyway\"."]

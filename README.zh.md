@@ -13,6 +13,8 @@
 
 <p align="center"><a href="https://whydonate.com/fundraising/support-100-free-open-source-github-repositories"><img src="assets/donate.zh.svg" height="56" alt="捐赠"></a></p>
 
+<p align="center"><a href="https://www.youtube.com/watch?v=yRqmMXKcpOg"><b>▶&#xFE0E; 看 15 秒视频</b></a></p>
+
 <p align="center"><a href="https://unhand.space/zh/">unhand.space</a>：扮演骗子，看看你能走多远</p>
 
 有个男人打电话给你妈妈，自称是银行的人，哄她打开向日葵、ToDesk 或 AnyDesk 这样的远程控制软件“处理问题”。现在，他的手握着她的鼠标，她的积蓄就在屏幕上。

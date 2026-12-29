@@ -13,6 +13,8 @@
 
 <p align="center"><a href="https://whydonate.com/fundraising/support-100-free-open-source-github-repositories"><img src="assets/donate.en.svg" height="56" alt="Donate"></a></p>
 
+<p align="center"><a href="https://www.youtube.com/watch?v=yRqmMXKcpOg"><b>▶&#xFE0E; Watch it in 15 seconds</b></a></p>
+
 <p align="center"><a href="https://unhand.space">unhand.space</a>: play the scammer and see how far you get</p>
 
 A man phones your mum. He says he's from her bank, and he gets her to open a remote-control app such as AnyDesk or TeamViewer "to fix it". Now his hand is on her mouse and her savings are on the screen.

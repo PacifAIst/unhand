@@ -53,6 +53,7 @@
   <div class="pitch">
     <h1>{% for line in x.slogan %}<span>{{ line }}</span> {% endfor %}<small>{{ x.what | safe }}</small></h1>
     <p>{{ x.lead }}</p>
+    <p><a href="{{ links.video | safe }}"><strong>▶&#xFE0E; {{ x.watch }}</strong></a></p>
     <a class="button" href="{{ links.download | safe }}">{{ x.download }}</a>
     <button class="textual" popovertarget="command">{{ x.command[0] }}</button>
     <div class="command" id="command" popover role="dialog" aria-labelledby="command-title">
