@@ -27,7 +27,7 @@ Unhand 会把那只手拿开。远程的手一动鼠标，它就拦住光标，�
 </p>
 
 > [!IMPORTANT]
-> 这是早期版本。目前在真实电脑上测试过一款远程工具，成功识破。请先[亲自测试](#测试)，再依靠它。
+> 这是早期版本。已测试十款远程工具，[全部成功识破](#测试)。请先在自己的电脑上试用，再依靠它。
 
 ## 安装
 
@@ -91,15 +91,15 @@ flowchart LR
 | 远程工具 | 结果 |
 |---|---|
 | TailRemote | 已识破 |
-| AnyDesk | 尚未测试 |
-| TeamViewer | 尚未测试 |
-| RustDesk | 尚未测试 |
-| UltraViewer | 尚未测试 |
-| 快速助手（Quick Assist） | 尚未测试 |
-| ScreenConnect | 尚未测试 |
-| ToDesk | 尚未测试 |
-| 向日葵（Sunlogin） | 尚未测试 |
-| UU远程 | 尚未测试 |
+| AnyDesk | 已识破 |
+| TeamViewer | 已识破 |
+| RustDesk | 已识破 |
+| UltraViewer | 已识破 |
+| 快速助手（Quick Assist） | 已识破 |
+| ScreenConnect | 已识破 |
+| ToDesk | 已识破 |
+| 向日葵（Sunlogin） | 已识破 |
+| UU远程 | 已识破 |
 
 每次改动之后，GitHub 上的一台 Windows 电脑都会对成品演练一次骗局：由程序移动鼠标，网络必须断开，然后恢复。这就是[演练代码](xtask/src/rehearse.rs)。
 

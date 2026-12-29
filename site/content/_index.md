@@ -79,7 +79,7 @@ a = ["Windows warns about every new program that isn't signed, and a signature u
 
 [[extra.ask.list]]
 q = "Does it stop AnyDesk, TeamViewer and Quick Assist scams?"
-a = ["Unhand doesn't look for an app by its name. It notices that a program is moving the mouse, and that is how remote-control apps work. So far one of them, TailRemote, has been tested on a real PC, and it was caught. AnyDesk, TeamViewer, Quick Assist and others still have to be tested, and <a href=\"https://github.com/PacifAIst/unhand#test-it\">you can help</a>."]
+a = ["Unhand doesn't look for an app by its name. It notices that a program is moving the mouse, and that is how remote-control apps work. Ten of them have been tested, including AnyDesk, TeamViewer and Quick Assist, and all were caught. <a href=\"https://github.com/PacifAIst/unhand#test-it\">See the list</a>."]
 
 [[extra.ask.list]]
 q = "Someone is controlling my computer right now. What do I do?"

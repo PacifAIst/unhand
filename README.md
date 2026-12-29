@@ -27,7 +27,7 @@ Unhand takes that hand off. The moment a remote hand moves the mouse, it stops t
 </p>
 
 > [!IMPORTANT]
-> This is an early version. One remote tool has been tested on a real PC so far, and it was caught. [Try it yourself](#test-it) before you rely on it.
+> This is an early version. Ten remote tools have been tested, and [all of them were caught](#test-it). Try it on your own PC before you rely on it.
 
 ## Install
 

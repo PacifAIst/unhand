@@ -79,7 +79,7 @@ a = ["Windows avisa de todo programa nuevo que no esté firmado, y la firma suel
 
 [[extra.ask.list]]
 q = "¿Frena las estafas con AnyDesk, TeamViewer o Asistencia rápida?"
-a = ["Unhand no busca un programa por su nombre. Nota que es un programa el que mueve el ratón, y así funcionan los de control remoto. Hasta ahora se ha probado uno, TailRemote, en un PC real, y lo detectó. Faltan por probar AnyDesk, TeamViewer, Asistencia rápida y otros, y <a href=\"https://github.com/PacifAIst/unhand/blob/main/README.es.md#pruébalo\">puedes ayudar</a>."]
+a = ["Unhand no busca un programa por su nombre. Nota que es un programa el que mueve el ratón, y así funcionan los de control remoto. Se han probado diez, entre ellos AnyDesk, TeamViewer y Asistencia rápida, y los detectó todos. <a href=\"https://github.com/PacifAIst/unhand/blob/main/README.es.md#pruébalo\">Ver la lista</a>."]
 
 [[extra.ask.list]]
 q = "Alguien está controlando mi ordenador ahora mismo. ¿Qué hago?"

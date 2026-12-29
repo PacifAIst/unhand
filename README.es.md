@@ -27,7 +27,7 @@ Unhand aparta esa mano. En cuanto una mano remota mueve el ratón, detiene el pu
 </p>
 
 > [!IMPORTANT]
-> Esta es una versión temprana. Hasta ahora se ha probado un programa remoto en un PC real, y lo detectó. [Pruébalo tú](#pruébalo) antes de confiar en él.
+> Esta es una versión temprana. Se han probado diez programas remotos y [los detectó todos](#pruébalo). Pruébalo en tu PC antes de confiar en él.
 
 ## Instalar
 
@@ -91,15 +91,15 @@ flowchart LR
 | Programa remoto | Resultado |
 |---|---|
 | TailRemote | Detectado |
-| AnyDesk | Sin probar |
-| TeamViewer | Sin probar |
-| RustDesk | Sin probar |
-| UltraViewer | Sin probar |
-| Asistencia rápida | Sin probar |
-| ScreenConnect | Sin probar |
-| ToDesk | Sin probar |
-| Sunlogin (向日葵) | Sin probar |
-| UU Remote (UU远程) | Sin probar |
+| AnyDesk | Detectado |
+| TeamViewer | Detectado |
+| RustDesk | Detectado |
+| UltraViewer | Detectado |
+| Asistencia rápida | Detectado |
+| ScreenConnect | Detectado |
+| ToDesk | Detectado |
+| Sunlogin (向日葵) | Detectado |
+| UU Remote (UU远程) | Detectado |
 
 Después de cada cambio, un Windows de GitHub representa la estafa contra el programa terminado: un programa mueve el ratón, e internet tiene que cortarse y volver. Este es [el ensayo](xtask/src/rehearse.rs).
 

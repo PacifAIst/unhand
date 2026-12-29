@@ -79,7 +79,7 @@ a = ["凡是没有签名的新程序，Windows 都会警告，而签名通常每
 
 [[extra.ask.list]]
 q = "能防 AnyDesk、向日葵、ToDesk 这类软件的诈骗吗？"
-a = ["Unhand 不靠名称识别软件。它发现的是有程序在移动鼠标，而远程控制软件正是这样工作的。目前在真实电脑上测试过一款，TailRemote，成功识破。AnyDesk、向日葵、ToDesk 等还没有测试，<a href=\"https://github.com/PacifAIst/unhand/blob/main/README.zh.md#测试\">欢迎你来帮忙</a>。"]
+a = ["Unhand 不靠名称识别软件。它发现的是有程序在移动鼠标，而远程控制软件正是这样工作的。已测试十款，包括 AnyDesk、向日葵和 ToDesk，全部成功识破。<a href=\"https://github.com/PacifAIst/unhand/blob/main/README.zh.md#测试\">查看列表</a>。"]
 
 [[extra.ask.list]]
 q = "现在就有人在控制我的电脑，怎么办？"
