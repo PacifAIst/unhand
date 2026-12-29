@@ -89,15 +89,15 @@ flowchart LR
 | Remote tool | Result |
 |---|---|
 | TailRemote | Caught |
-| AnyDesk | Not tested yet |
-| TeamViewer | Not tested yet |
-| RustDesk | Not tested yet |
-| UltraViewer | Not tested yet |
-| Quick Assist | Not tested yet |
-| ScreenConnect | Not tested yet |
-| ToDesk | Not tested yet |
-| Sunlogin (向日葵) | Not tested yet |
-| UU Remote (UU远程) | Not tested yet |
+| AnyDesk | Caught |
+| TeamViewer | Caught |
+| RustDesk | Caught |
+| UltraViewer | Caught |
+| Quick Assist | Caught |
+| ScreenConnect | Caught |
+| ToDesk | Caught |
+| Sunlogin (向日葵) | Caught |
+| UU Remote (UU远程) | Caught |
 
 After every change, a Windows machine at GitHub plays the scam against the finished program: a program moves the mouse, and the internet has to go and come back. This is [the rehearsal](xtask/src/rehearse.rs).
 
